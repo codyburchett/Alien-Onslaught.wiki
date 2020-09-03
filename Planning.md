@@ -8,7 +8,7 @@ Player's name, number of lives, stop and start button, ability to move character
 
 ## Outputs:
 
-Display players name, score and number of lives remaining, high scores, enemies following the player, the player moving around directed by the mouse and can rotate left and right, and a usable missile that will collide with enemies.
+Display players name, score and number of lives remaining, high scores, enemies move down the screen, the player moving around directed by the mouse, and a usable missile that will collide with enemies.
 
 ## Variables:
 
@@ -16,7 +16,7 @@ Both lives and score as an integer, area as a rectangle and player as a bitmap.
 
 ## Processing: 
 
-The program needs to move the enemies across the panel directed towards the player. The program needs to check for collisions between the player and the enemies, and whether the enemies have passed through the player, hit the edge of the screen and updated the score and lives appropriately. If a certain score is reached, the enemy speeds increase. The player has a usable missile in which the program will need to check for collisions between the missile and enemies.Another timer will be used to animate the enemies, and another to animate the player and the missile. The program also needs to check for a key down event to see whether the left or right arrow key was pressed, to rotate the player and a mouse move event to move the player. There will also be a key up event to allow for smooth movement.
+The program needs to move the enemies down the panel directed towards the player. The program needs to check for collisions between the players missile and the enemies, and whether the enemies have collided with the missile, hit the edge of the screen and updated the score and lives appropriately. If a certain score is reached, more enemies will appear. The player has a usable missile in which the program will need to check for collisions between the missile and enemies. Another timer will be used to animate the enemies, and another to animate the player and the missile. There will also be a key up event to allow for smooth movement.
 
 ## Psuedocode:
 
@@ -34,15 +34,15 @@ When user clicks "start" enable timers to start the game
 
 Repeat
 
-Move enemies across the screen
+Move enemies down the screen
 
-Move player in response to the mouse and rotate in response to the arrow keys
+Move player in response to the mouse 
 
 If a missile hits an enemy
 * Increase score by 1
 * Display the score
 
-If a enemy hits the player’s character then
+If a enemy gets pass the player
 * Decrease lives by 1
 * Display the score.
 
